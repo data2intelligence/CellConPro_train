@@ -55,23 +55,23 @@ def main():
     gc.collect()
     if torch.cuda.is_available():
         torch.cuda.empty_cache()
-    with open("../Data/AOAHPositive.txt", 'r') as f:
+    with open("../Data/MmIFPositive.txt", 'r') as f:
         for line in f:
             allsamples.append((line.rstrip(),1,"AOAH",None))
-    with open("../Data/AOAHNegative.txt", 'r') as f:
+    with open("../Data/MmIFNegative.txt", 'r') as f:
         for line in f:
             allsamples.append((line.rstrip(),0,"AOAH",None))
-    with open("../Data/AOAHdata.pkl", 'rb') as f:
-        [aoahdata] = pickle.load(f)
-    aoahdata = torch.from_numpy(aoahdata)
-    aoahdata = aoahdata.to(device)
+    with open("../Data/MmIFdata.pkl", 'rb') as f:
+        [mmifdata] = pickle.load(f)
+    mmifdata = torch.from_numpy(mmifdata)
+    mmifdata = mmifdata.to(device)
     with torch.no_grad():
-        for i in range(0, aoahdata.size(0), batchsize):
-            batchdata = aoahdata[i:i+batchsize]
+        for i in range(0, mmifdata.size(0), batchsize):
+            batchdata = mmifdata[i:i+batchsize]
             batchdata = F.interpolate(batchdata, size=(224, 224), mode='bilinear')
             batchdata = (batchdata - mean) / std
             alldata.append(batchdata.cpu())
-    del aoahdata, batchdata
+    del mmifdata, batchdata
     gc.collect()
     if torch.cuda.is_available():
         torch.cuda.empty_cache()
