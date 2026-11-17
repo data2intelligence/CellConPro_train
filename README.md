@@ -5,7 +5,7 @@ CellConPro is a deep learning framework that detects contacts between two cells 
 ## Dependencies
 
 - Python version \>= 3.9.
-- Python packages: pytorch, torchvision, numpy, scikit-learn, csv, multiprocessing, time, pickle, gc.
+- Python packages: torch, torchvision, numpy, scikit-learn, csv, multiprocessing, time, pickle, gc.
 
 ## Tutorial:
 
