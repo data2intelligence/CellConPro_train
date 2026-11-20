@@ -5,12 +5,32 @@ CellConPro is a deep learning framework that detects contacts between two cells 
 ## Dependencies
 
 - Python version \>= 3.9.
-- Python packages: torch, torchvision, numpy, scikit-learn, csv, multiprocessing, time, pickle, gc.
+- Python packages: torch, torchvision, numpy, scikit-learn.
 
 ## Tutorial:
 
 Please download the training data from this <a href="https://doi.org/10.5281/zenodo.23986869"
-target="_blank">Link</a> and place the Data folder at the same level as Code folder. Run Python script Train.py (either directly or submit a batch job using run.sh) to obtain the trained model as output CellConPro.pth. Other output include one CSV file for each hyperparameter tuning run, containing the train loss, validation loss and auroc values at each epoch for 5-fold cross-validation, and one final csv file containing the train loss and test loss values at each epoch for the optimal hyperparameter set. 
+target="_blank">Link</a> and place the Data folder at the same level as Code folder. 
+
+First, open a terminal on your machine and navigate to the Code folder:
+
+```bash
+cd /path/to/CellConPro_train/Code
+``` 
+
+To train the CellConPro model: 
+
+```bash
+python3 Train.py
+``` 
+
+To train the CellConPro model on a cluster by submitting a Slurm job, after adjusting resource requests in run.sh and the Python module in jobscript to match your cluster's configuration:
+
+```bash
+bash run.sh
+``` 
+
+The output is the trained model CellConPro.pth. Other output include one CSV file for each hyperparameter tuning run, containing the train loss, validation loss and auroc values at each epoch for 5-fold cross-validation, and one final csv file containing the train loss and the held-out test loss values at each epoch for the optimal hyperparameter set. 
 
 ## Contact
 
