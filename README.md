@@ -9,7 +9,7 @@ CellConPro is a deep learning framework that detects contacts between two cells 
 
 ## Tutorial:
 
-Please download the training data from this <a href="https://doi.org/10.5281/zenodo.23986869"
+Please download the training data from this <a href="https://zenodo.org/records/23986869?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjZkYmU4OTc0LWQwOWMtNGRjMi05ODNhLTVjMTI5OWM2ZDQxNiIsImRhdGEiOnt9LCJyYW5kb20iOiIwZTY4NmRiNWVjMjE0OWY4NjgzMzk2ZTAxOTRhYjdhZCJ9.aBRZCGNINiV6VtjZra1qgV6GtAEe0EjN8PN_qDqcN2OyzS7hFjxawUvce3KDja2HckK8DMpynYaBaazsSMCv8g"
 target="_blank">Link</a> and place the Data folder at the same level as Code folder. 
 
 First, open a terminal on your machine and navigate to the Code folder:
